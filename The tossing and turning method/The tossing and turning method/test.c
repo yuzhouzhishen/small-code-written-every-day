@@ -4,14 +4,14 @@ int main()
 {
 	int a = 0;
 	int b = 0;
-	int t = 0;
+	int c = 0;
 	scanf("%d %d", &a, &b);
 	while (b)
 	{
-		t = a % b;
+		c = a % b;
 		a = b;
-		b = t;
+		b = c;
 	}
-	printf("最大公约数为%d", a);
+	printf("最大公约数是%d", a);
 	return 0;
 }

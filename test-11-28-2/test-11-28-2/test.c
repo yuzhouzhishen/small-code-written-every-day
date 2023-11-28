@@ -1,5 +1,6 @@
 #include<stdio.h>
 #include<string.h>
+#define _CRT_SECURE_NO_WARNINGS
 
 struct Stu
 {
@@ -61,5 +62,21 @@ void test()
 int main()
 {
 	test();
+	return 0;
+}
+
+
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+	char arr[] = "abcdasdf@121213.lijun#666";
+	char* p = arr;
+	char* s = NULL;
+	char arr1[] = "@.#";
+	for (s = strtok(p, arr1); s != NULL; s = strtok(NULL, arr1))
+	{
+		printf("%s\n", s);
+	}
 	return 0;
 }
